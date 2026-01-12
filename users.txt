@@ -1,0 +1,14 @@
+﻿
+Admin|admin1234|Administrator|admin@tourism.com|Karachi|Sindh|Pakistan|24.8607|67.0011|1
+Muhammad|12345|Muhammad Bin Shayan|muhammadbinshayan999@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+zaib|12345|Syed Zaid khalid|zaidkhalid@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+1234|1234|1234|1234@email.com|Unknown|Unknown|Unknown|0.0000|0.0000|0
+New|new|new|new@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+Hello |23456|Hello World|hello@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+newuser|newuser|newuser|newuser@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+Waleed|12345|Waleed Ahmed|waleedahmed@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+hellouser|hellouser|hellouser|heelouser@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+hello123|12345|kks|sksk@gmail.com|Karachi|Sindh|PK|24.8608|67.0104|0
+Agha|agha|Aghajeee|aghajeeemail|Karachi|Sindh|PK|24.8608|67.0104|0
+Hamza|12345|Hamza Khan|hamzakhangmail|Karachi|Sindh|PK|24.8608|67.0104|0
+ none|1234|none ae|aigmail|Karachi|Sindh|PK|24.8608|67.0104|0

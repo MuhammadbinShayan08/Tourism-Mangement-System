@@ -1,0 +1,44 @@
+BookingID: 33977 | Customer: Muhammad | Package: Patriata Chairlift Day
+Adults: 1 | Children: 0 | Hotel: 3 stars
+Room: Double | Transport: Flight | Meal: Only Breakfast
+Add-ons: Pickup  | Total: Rs 7875.00 | Date: 2025-11-26 00:15
+Phone: 03231220133 | CNIC: 4210152149453
+-------------------------------------------
+BookingID: 19176 | Customer: zaib | Package: Rush Lake High Trek
+Adults: 1 | Children: 0 | Hotel: 5 stars
+Room: Double | Transport: Flight | Meal: Full Board
+Add-ons: Drone , Jeep , Rafting , Trekking , Pickup  | Total: Rs 126525.00 | Date: 2025-11-26 10:08
+Phone: 12345678901 | CNIC: 1234567890123
+-------------------------------------------
+BookingID: 32722 | Customer: Hello  | Package: Chitral Hindu Kush Trail
+Hotel: 5 stars
+Room: Family | Transport: Flight | Meal: Full Board
+Add-ons: Drone , Rafting  | Total: Rs 81585.00 | Date: 2025-11-26 11:17
+Phone: 03231220133 | CNIC: 4210152149453
+-------------------------------------------
+BookingID: 12885 | Customer: hellouser | Package: Ormara-Pasni Coastal Drive
+Hotel: 4 stars
+Room: Family | Transport: Train | Meal: Only Breakfast
+Add-ons: Jeep , Trekking  | Total: Rs 48825.00 | Date: 2025-11-26 12:23
+Phone: 03231220133 | CNIC: 4210152149453
+-------------------------------------------
+BookingID: 13427 | Customer: Ayesha | Package: Deosai Plateau Explorer
+Hotel: 5 stars | Room: Family | Transport: Flight | Meal: Full Board
+Add-ons: Drone, Jeep, Rafting,  | Total: Rs 89144.99 | Date: 2026-01-12 21:42
+Phone: 03219206315 | CNIC: 4210152149453
+-------------------------------------------
+BookingID: 22593 | Customer: Hamza | Package: Fairy Meadows Trek
+Hotel: 5 stars | Room: Family | Transport: Flight | Meal: Full Board
+Add-ons: Drone, Jeep, Rafting,  | Total: Rs 102584.99 | Date: 2026-01-12 22:28
+Phone: 03219106415 | CNIC: 4210152289893
+-------------------------------------------
+BookingID: 23775 | Customer: Muhammad | Package: Sindh Ancient Wonders
+Hotel: 4 stars | Room: Double | Transport: Car | Meal: Full Board
+Add-ons: Drone, Jeep,  | Total: Rs 51975.00 | Date: 2026-01-12 22:34
+Phone: 12345678911 | CNIC: 4210152149453
+-------------------------------------------
+BookingID: 24448 | Customer:  none | Package: Northern Heights Expedition
+Hotel: 3 stars | Room: Single | Transport: Bus | Meal: Only Breakfast
+Add-ons:  | Total: Rs 49350.00 | Date: 2026-01-12 22:37
+Phone: 12345678911 | CNIC: 1234567891234
+-------------------------------------------
